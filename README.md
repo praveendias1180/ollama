@@ -30,7 +30,7 @@ Asking why the sky is blue is a common question. I asked it from Ollama.
 
 ```
 ollama run llama3.2
-````
+```
 
 ```
 ollama list
